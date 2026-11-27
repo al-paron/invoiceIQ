@@ -1,0 +1,30 @@
+{
+  "document_id": "000001",
+  "date_issue": "02 June, 2030",
+  "vendor_name": "Olivia Wilson",
+  "customer_name": "Studio Shodwe",
+  "currency": "$",
+  "amount_total_net": "$755",
+  "amount_total_tax": null,
+  "amount_total_gross": "$755",
+  "line_items": [
+    {
+      "description": "Logo",
+      "quantity": "1",
+      "unit_price": "$500",
+      "amount": "$500"
+    },
+    {
+      "description": "Banner (2x6m)",
+      "quantity": "2",
+      "unit_price": "$45",
+      "amount": "$90"
+    },
+    {
+      "description": "Poster (1x2m)",
+      "quantity": "3",
+      "unit_price": "$55",
+      "amount": "$165"
+    }
+  ]
+}

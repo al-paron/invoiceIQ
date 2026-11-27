@@ -1,0 +1,36 @@
+{
+  "document_id": "12345",
+  "date_issue": "30 July 2025",
+  "vendor_name": "Juliana Silva",
+  "customer_name": "Estelle Darcy",
+  "currency": "$",
+  "amount_total_net": "$870",
+  "amount_total_tax": "$87",
+  "amount_total_gross": "$957",
+  "line_items": [
+    {
+      "description": "White Basic Tank Top",
+      "quantity": "2",
+      "unit_price": "$80",
+      "amount": "$160"
+    },
+    {
+      "description": "Denim Jacket",
+      "quantity": "1",
+      "unit_price": "$320",
+      "amount": "$320"
+    },
+    {
+      "description": "Bamboo Underwear",
+      "quantity": "3",
+      "unit_price": "$50",
+      "amount": "$150"
+    },
+    {
+      "description": "Striped Pants",
+      "quantity": "1",
+      "unit_price": "$240",
+      "amount": "$240"
+    }
+  ]
+}
