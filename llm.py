@@ -69,7 +69,7 @@ def call_llm(system: str, user_text: str, image: bytes | None = None, temperatur
             last_error = error
             if error.status_code not in RETRY_CODES or attempt == MAX_RETRIES:
                 raise
-            wait = min(10 + 10 * attempt, 40)  # 2, 4, 8, 16, 30 секунд
+            wait = min(10 + 10 * attempt, 40)
             print(f"  ...{error.status_code}, попытка {attempt}/{MAX_RETRIES}, жду {wait} сек")
             time.sleep(wait)
     if response is None:
