@@ -4,7 +4,7 @@ import os
 
 from openai import OpenAI
 
-BASE_URL = os.getenv("LLM_BASE_URL", "https://api.deepseek.com")  # тестировал на других настройках окружения, см отчет
+BASE_URL = os.getenv("LLM_BASE_URL", "https://api.deepseek.com")
 MODEL = os.getenv("LLM_MODEL", "deepseek-flash")
 
 client = OpenAI(base_url=BASE_URL, api_key=os.getenv("LLM_API_KEY"))
